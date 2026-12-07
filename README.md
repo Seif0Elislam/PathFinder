@@ -34,7 +34,7 @@ The system combines **Natural Language Processing**, **collaborative filtering**
  
 ## 📂 Repository Status
  
-> 🚧 **Code and full documentation will be uploaded upon project completion in July 2026.**
+> 🚧 **Code and full documentation will be uploaded soon.**
 >
 > This repository is actively being developed. Check back soon — full source code, architecture diagrams, setup instructions, and a live demo link will all be available here.
  
